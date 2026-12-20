@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #06141B;
+    color: #CCD0CF;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #06141B;
+    color: #CCD0CF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #06141B;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #253745;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4A5C6A;
+  }
+}
+
+@layer components {
+  .bizora-surface {
+    background: linear-gradient(180deg, rgba(17, 33, 45, 0.92) 0%, rgba(17, 33, 45, 0.78) 100%);
+    border: 1px solid rgba(74, 92, 106, 0.34);
+    backdrop-filter: blur(14px);
+  }
+
+  .bizora-card-hover {
+    transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 0.28s ease,
+      box-shadow 0.28s ease;
+  }
+  .bizora-card-hover:hover {
+    transform: translateY(-4px);
+    border-color: rgba(155, 168, 171, 0.45);
+    box-shadow: 0 18px 42px -12px rgba(6, 20, 27, 0.85), 0 0 28px -8px rgba(155, 168, 171, 0.14);
+  }
+
+  .bizora-input {
+    @apply w-full rounded-xl bg-bizora-navy/80 border border-bizora-steel px-3.5 py-2.5 text-sm text-bizora-cloud placeholder:text-bizora-soft focus:outline-none focus:border-bizora-ice focus:ring-2 focus:ring-bizora-ice/20 transition-all;
+  }
+
+  .bizora-label {
+    @apply block text-xs font-medium uppercase tracking-wider text-bizora-ice mb-1.5;
+  }
+
+  .bizora-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(37, 55, 69, 0.22) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(37, 55, 69, 0.22) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #06141B !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

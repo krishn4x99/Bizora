@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#06141B"/>
+  <defs>
+    <linearGradient id="bm_top" x1="26" y1="16" x2="90" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCD0CF"/>
+      <stop offset="52%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#253745"/>
+    </linearGradient>
+    <linearGradient id="bm_left" x1="26" y1="36" x2="48" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BA8AB"/>
+      <stop offset="100%" stop-color="#253745"/>
+    </linearGradient>
+    <linearGradient id="bm_mid" x1="28" y1="76" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11212D"/>
+      <stop offset="50%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#9BA8AB"/>
+    </linearGradient>
+    <linearGradient id="bm_bot" x1="34" y1="98" x2="94" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11212D"/>
+      <stop offset="55%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#9BA8AB"/>
+    </linearGradient>
+  </defs>
+  <!-- Upper wing forming top of split B -->
+  <path d="M28 16L84 44C91 47.5 92 56.5 85.5 61L71 71C77 65 77 56.5 70.5 53L28 31.5V16Z" fill="url(#bm_top)"/>
+  <!-- Inner vertical left pillar -->
+  <path d="M28 38.5L46 47.5V76L28 85V38.5Z" fill="url(#bm_left)"/>
+  <!-- Center diagonal bar -->
+  <path d="M28 88L65 65C69 62.5 74 64.5 75.5 69L54 83.5L28 100V88Z" fill="url(#bm_mid)"/>
+  <!-- Lower curved ribbon closing the B -->
+  <path d="M40 94L73 72C79.5 67.5 85.5 61.5 87 54C92 60 91.5 69.5 85 75.5L93 80.5C99.5 84.5 99.5 91.5 92.5 96L54 106L40 94Z" fill="url(#bm_bot)"/>
+</svg>

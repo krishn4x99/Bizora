@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 116" fill="none">
+  <defs>
+    <linearGradient id="bmark_top" x1="12" y1="8" x2="88" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCD0CF"/>
+      <stop offset="48%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#253745"/>
+    </linearGradient>
+    <linearGradient id="bmark_left" x1="12" y1="30" x2="36" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BA8AB"/>
+      <stop offset="65%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#11212D"/>
+    </linearGradient>
+    <linearGradient id="bmark_mid" x1="14" y1="84" x2="66" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#253745"/>
+      <stop offset="55%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#9BA8AB"/>
+    </linearGradient>
+    <linearGradient id="bmark_bot" x1="24" y1="104" x2="96" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11212D"/>
+      <stop offset="48%" stop-color="#4A5C6A"/>
+      <stop offset="100%" stop-color="#9BA8AB"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 8L76 41C85 45.5 85.5 58 76.5 63.5L65 70.5C73 64 73 53.5 64 49L12 22.5V8Z" fill="url(#bmark_top)"/>
+  <path d="M12 31L33 41.5V73L12 84V31Z" fill="url(#bmark_left)"/>
+  <path d="M12 89L54 62C60 58 67 60.5 68.5 66L28 93L12 103V89Z" fill="url(#bmark_mid)"/>
+  <path d="M27 98L68 72C75 67.5 81 60.5 83 51C88 57.5 87 67.5 79.5 74L89.5 80C97.5 84.5 97 94.5 88.5 99.5L46 112L27 98Z" fill="url(#bmark_bot)"/>
+</svg>
